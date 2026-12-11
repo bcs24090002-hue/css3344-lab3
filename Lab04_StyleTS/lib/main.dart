@@ -633,12 +633,16 @@ class OutfitPage extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(fit.category.toUpperCase()),
+                Text(
+                  fit.category.toUpperCase(),
+                  style: const TextStyle(color: Colors.white70),
+                ),
                 Text(
                   fit.title,
-                  style: Theme.of(context).textTheme.headlineMedium,
+                  style: Theme.of(context).textTheme.headlineMedium
+                      ?.copyWith(color: Colors.white),
                 ),
-                Text(fit.notes),
+                Text(fit.notes, style: const TextStyle(color: Colors.white70)),
               ],
             ),
           ),
